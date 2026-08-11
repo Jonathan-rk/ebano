@@ -1,0 +1,56 @@
+/* ============================================================
+   Espaço Ébano — design tokens
+   Palette born from the brand's own name: ébano (ebony wood).
+   Dark, polished-wood canvas at the anchors (hero / final CTA),
+   warm ivory in between for long-form reading comfort.
+   ============================================================ */
+
+:root {
+  /* ---- color: wood + botanical ---- */
+  --ebano-900: #170f0a;   /* deepest ebony — hero/footer canvas */
+  --ebano-800: #241811;   /* card/section surface on dark canvas */
+  --ebano-700: #34241a;   /* hairline borders on dark canvas */
+  --ivory-050: #faf5ea;   /* lightest ivory — page background */
+  --ivory-100: #f2e8d6;   /* card surface on light canvas */
+  --ivory-200: #e6d6b8;   /* hairline borders on light canvas */
+  --ink: #241811;         /* body text on ivory */
+  --ink-muted: #6f5f4d;   /* secondary text on ivory */
+  --gold: #c99a4b;        /* primary accent — grain line, CTAs on dark */
+  --gold-dim: #a17a37;    /* gold hover/active */
+  --clay: #b6572e;        /* secondary accent — links, CTA on light */
+  --clay-dim: #954726;    /* clay hover/active */
+  --moss: #6b7a4f;        /* tertiary — texture tags */
+  --moss-dim: #566341;
+
+  /* ---- type ---- */
+  --font-display: "Fraunces", "Iowan Old Style", serif;
+  --font-body: "Karla", "Segoe UI", sans-serif;
+
+  --step--1: clamp(0.83rem, 0.8rem + 0.15vw, 0.92rem);
+  --step-0:  clamp(1rem, 0.96rem + 0.2vw, 1.125rem);
+  --step-1:  clamp(1.25rem, 1.16rem + 0.4vw, 1.5rem);
+  --step-2:  clamp(1.6rem, 1.4rem + 0.9vw, 2.1rem);
+  --step-3:  clamp(2.1rem, 1.7rem + 1.8vw, 3.1rem);
+  --step-4:  clamp(2.7rem, 2.05rem + 3vw, 4.4rem);
+  --step-5:  clamp(3.4rem, 2.4rem + 4.6vw, 6rem);
+
+  /* ---- space ---- */
+  --space-3xs: 0.25rem;
+  --space-2xs: 0.5rem;
+  --space-xs: 0.75rem;
+  --space-sm: 1rem;
+  --space-md: 1.75rem;
+  --space-lg: 2.75rem;
+  --space-xl: 4.5rem;
+  --space-2xl: 7rem;
+  --space-3xl: 10rem;
+
+  /* ---- layout ---- */
+  --content-w: 76rem;
+  --text-w: 42rem;
+  --radius-sm: 6px;
+  --radius-md: 14px;
+  --radius-lg: 28px;
+
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+}

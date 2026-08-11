@@ -1,0 +1,6 @@
+<svg viewBox="0 0 44 44" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Espaço Ébano">
+  <path d="M29,12 C36,16 36,26 28,31 C20,36 9,33 7,25 C5,18 11,11 19,12 C25,12.7 28,17 25,21 C23,24 18,23.5 17,20.5"
+        fill="none" stroke="#c99a4b" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M26,14 C29,5 37,1 42,6 C38,13 30,17 25,17 Z" fill="#c99a4b"/>
+  <line x1="27" y1="15.5" x2="40" y2="7" stroke="#170f0a" stroke-width="1" stroke-linecap="round" opacity="0.5"/>
+</svg>
